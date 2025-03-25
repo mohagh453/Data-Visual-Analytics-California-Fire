@@ -1,0 +1,26 @@
+Neural Network with Clusters:
+                  precision    recall  f1-score   support
+
+       No Damage       0.86      0.93      0.89      9439
+ Affected (1-9%)       0.41      0.13      0.19       914
+  Minor (10-25%)       0.00      0.00      0.00       252
+  Major (26-50%)       0.00      0.00      0.00       130
+Destroyed (>50%)       0.91      0.92      0.92     13868
+
+        accuracy                           0.88     24603
+       macro avg       0.43      0.40      0.40     24603
+    weighted avg       0.86      0.88      0.86     24603
+
+
+Neural Network without Clusters:
+                  precision    recall  f1-score   support
+
+       No Damage       0.86      0.93      0.89      9439
+ Affected (1-9%)       0.46      0.09      0.15       914
+  Minor (10-25%)       0.20      0.00      0.01       252
+  Major (26-50%)       0.00      0.00      0.00       130
+Destroyed (>50%)       0.90      0.93      0.91     13868
+
+        accuracy                           0.88     24603
+       macro avg       0.48      0.39      0.39     24603
+    weighted avg       0.86      0.88      0.86     24603

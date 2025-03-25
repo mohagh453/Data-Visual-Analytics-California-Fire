@@ -3,7 +3,7 @@ import numpy as np
 
 def Data_load():
     # Load data and initial cleanup
-    data = pd.read_csv("CA_Wildfire_Data.csv", low_memory=False)
+    data = pd.read_csv("Data/CA_Wildfire_Data.csv", low_memory=False)
     df = data.copy()
 
     # Remove columns with excessive missing/unknown values
