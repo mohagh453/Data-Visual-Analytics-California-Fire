@@ -1,7 +1,7 @@
 import pandas as pd
 import numpy as np
 
-def Data_load():
+def Data_load(binary_only=False):
     # Load data and initial cleanup
     data = pd.read_csv("Data/CA_Wildfire_Data.csv", low_memory=False)
     df = data.copy()
@@ -33,7 +33,10 @@ def Data_load():
     # Handle missing values
     df = df.dropna(subset=["* Damage", "* Street Number"])
     df = df[df["* Damage"] != "Inaccessible"]
-    #df = df[(df["* Damage"] == "No Damage") | (df["* Damage"] == "Destroyed (>50%)")]
+    
+    # Filter for binary classification if requested
+    if binary_only:
+        df = df[(df["* Damage"] == "No Damage") | (df["* Damage"] == "Destroyed (>50%)")]
 
     # Filter rows with too many missing values
     df["null_count"] = df.isnull().sum(axis=1)
