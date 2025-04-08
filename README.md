@@ -2,7 +2,7 @@
 This is the repo for team 87's wildfire prediction project.
 This repository contains:
 - Data folder: Contains the file `CA_Wildfire_Data.csv`, which holds the wildfire data for model predictions.
-- Clean_up.pu: A script to  clean and prepare the data
+- Clean_up.py: A script to  clean and prepare the data
 - neural_net.py: A script to train a neural network.
 - Shap.ipynb: A Jupyter notebook to train Random Forest and XGBoost models and do SHAP analysis
 - Visual_ML_Model.ipynb:The main Jupyter Notebook that includes the dashboard and visualization components.
