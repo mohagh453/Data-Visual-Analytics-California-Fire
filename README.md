@@ -7,6 +7,12 @@ This repository contains:
 - Shap.ipynb: A Jupyter notebook to train Random Forest and XGBoost models and do SHAP analysis
 - Visual_ML_Model.ipynb:The main Jupyter Notebook that includes the dashboard and visualization components.
 
+Requirements
+Install dependencies with:
+```bash
+pip install -r requirements.txt
+```
+
 ## Neural Network vs. Random Forest & XGBoost with SHAP Analysis
 
 ## How to Use 
@@ -24,11 +30,7 @@ To train the Random Forest and XGBoost models and perform SHAP analysis, run the
 bash
 jupyter notebook Shap.ipynb
 
-Requirements
-Install dependencies with:
-```bash
-pip install -r requirements.txt
-```
+
 📁 Project Structure
 ```bash
 .
