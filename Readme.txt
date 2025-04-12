@@ -8,6 +8,7 @@ This repository contains tools for predicting wildfires using machine learning m
 
 📂 Repository Contents
 ---------------------
+- /Clustering                      # Folder containing cluster experiment (unused in visuals)
 - /Data/CA_Wildfire_Data.csv       # Primary wildfire dataset
 - clean_up.py                      # Data cleaning/preprocessing script
 - neural_net.py                    # Neural network training script
@@ -35,6 +36,7 @@ Interactive wildfire prediction interface
 📂 File Structure
 ----------------
 .
+├── Clustering/
 ├── neural_net.py
 ├── Shap.ipynb
 ├── Visual_ML_Model.ipynb

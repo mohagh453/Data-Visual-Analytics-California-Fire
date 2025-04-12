@@ -25,6 +25,12 @@ To train the neural network, run:
 python neural_net.py
 ```
 
+If you would like to run the scalability experiment of this model, run:
+
+```bash
+python neural_net.py --scalability
+```
+
 🔹 Train Random Forest, XGBoost, and Run SHAP Analysis 
 To train the Random Forest and XGBoost models and perform SHAP analysis, run the following:
 bash
@@ -34,6 +40,7 @@ jupyter notebook Shap.ipynb
 📁 Project Structure
 ```bash
 .
+├── Clustering            # Folder containing experiment (unused in visuals)
 ├── neural_net.py         # Train neural network
 ├── Shap.ipynb            # Random Forest, XGBoost, SHAP analysis
 ├── README.md             # Project instructions
